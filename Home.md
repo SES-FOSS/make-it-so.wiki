@@ -3,7 +3,8 @@ MakeItSo converts Visual Studio solutions to gcc makefiles. Its aim is to suppor
 * VS2008 and VS2010 support.
 * C and C++ executables, static libraries and dlls.
 * C# executables and class-library assemblies.
-* Projects with libraries linked implicitly via project dependencies.*   Libraries that link in dependent libraries. See the [[project roadmap]] for the current state of the project. 
+* Projects with libraries linked implicitly via project dependencies.
+* Libraries that link in dependent libraries. See the [[project roadmap]] for the current state of the project. 
 
 ## Links to further details
 
@@ -26,7 +27,7 @@ Many solutions can be converted by MakeItSo with no extra information needed. Bu
 
 To perform continuous conversion of solutions that need extra information, you can provide a `MakeItSo.config` file. 
 
-### Contributing
+## Contributing
 
 ~~Please get in touch if you would like to contribute to the project.~~ Just **prprprprpr**.
 
